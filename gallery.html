@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Gallery | Guru Palace Indian Restaurant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div id="preloader"><div class="pre-inner"><div class="pre-logo"><svg width="64" height="64" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" stroke="#C9963A" stroke-width="2" fill="none"/><text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" font-family="Playfair Display,serif" font-size="18" font-weight="700" fill="#C9963A">GP</text></svg></div><div class="pre-bar"><div class="pre-fill"></div></div></div></div>
+<header class="navbar" id="navbar"><div class="nav-wrap"><a href="index.html" class="logo"><div class="logo-ring"><span class="logo-star">✦</span></div><div class="logo-txt"><span class="logo-main">Guru Palace</span><span class="logo-sub">Indian Restaurant</span></div></a><nav class="nav-links" id="navLinks"><a href="index.html" class="nl">Home</a><a href="menu.html" class="nl">Menu</a><a href="reservations.html" class="nl">Reservations</a><a href="gallery.html" class="nl active">Gallery</a><a href="catering.html" class="nl">Catering</a><a href="contact.html" class="nl">Contact</a></nav><div class="nav-right"><a href="tel:7323989022" class="nav-tel"><i class="fas fa-phone-alt"></i> (732) 398-9022</a><a href="menu.html" class="btn-gold">Order Online</a><button class="burger" id="burger"><span></span><span></span><span></span></button></div></div></header>
+<div class="mob-overlay" id="mobOverlay"><div class="mob-panel"><button class="mob-close" id="mobClose">✕</button><a href="index.html" class="mob-nl">Home</a><a href="menu.html" class="mob-nl">Menu</a><a href="reservations.html" class="mob-nl">Reservations</a><a href="gallery.html" class="mob-nl">Gallery</a><a href="catering.html" class="mob-nl">Catering</a><a href="contact.html" class="mob-nl">Contact</a></div></div>
+
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1920&q=80')"><div class="ph-ov"></div><div class="ph-cnt"><nav class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Gallery</span></nav><h1>Our <em>Gallery</em></h1><p>A visual feast of flavors, ambiance & celebrations</p></div></section>
+
+<section class="gal-sec sec" id="gallery">
+  <div class="container">
+    <div class="gal-filter aos-fade-up">
+      <button class="gf-btn active" data-g="all">All</button>
+      <button class="gf-btn" data-g="food">🍛 Food</button>
+      <button class="gf-btn" data-g="ambiance">✨ Ambiance</button>
+      <button class="gf-btn" data-g="events">🎉 Events</button>
+      <button class="gf-btn" data-g="chefs">👨‍🍳 Chefs</button>
+    </div>
+    <div class="gal-grid" id="galGrid"></div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <div class="lb-bg" id="lbBg"></div>
+  <button class="lb-close" id="lbClose">✕</button>
+  <button class="lb-prev" id="lbPrev"><i class="fas fa-chevron-left"></i></button>
+  <img class="lb-img" id="lbImg" src="" alt=""/>
+  <button class="lb-next" id="lbNext"><i class="fas fa-chevron-right"></i></button>
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<footer class="footer"><div class="foot-main"><div class="container"><div class="foot-grid"><div class="foot-brand"><div class="foot-logo"><div class="logo-ring"><span class="logo-star">✦</span></div><div class="logo-txt"><span class="logo-main">Guru Palace</span><span class="logo-sub">Indian Restaurant</span></div></div><p>Authentic Indian cuisine in North Brunswick, NJ.</p></div><div class="foot-col"><h4>Quick Links</h4><ul><li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li><li><a href="menu.html"><i class="fas fa-chevron-right"></i> Menu</a></li><li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li></ul></div></div></div></div><div class="foot-bot"><div class="container"><div class="fb-inner"><p>© 2025 Guru Palace. All Rights Reserved.</p></div></div></div></footer>
+<button id="btt" class="btt-btn"><i class="fas fa-chevron-up"></i></button>
+<div id="toast" class="toast"></div>
+<script src="js/main.js"></script>
+</body>
+</html>

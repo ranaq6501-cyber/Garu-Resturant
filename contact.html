@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Contact | Guru Palace Indian Restaurant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div id="preloader"><div class="pre-inner"><div class="pre-logo"><svg width="64" height="64" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" stroke="#C9963A" stroke-width="2" fill="none"/><text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" font-family="Playfair Display,serif" font-size="18" font-weight="700" fill="#C9963A">GP</text></svg></div><div class="pre-bar"><div class="pre-fill"></div></div></div></div>
+<header class="navbar" id="navbar"><div class="nav-wrap"><a href="index.html" class="logo"><div class="logo-ring"><span class="logo-star">✦</span></div><div class="logo-txt"><span class="logo-main">Guru Palace</span><span class="logo-sub">Indian Restaurant</span></div></a><nav class="nav-links" id="navLinks"><a href="index.html" class="nl">Home</a><a href="menu.html" class="nl">Menu</a><a href="reservations.html" class="nl">Reservations</a><a href="gallery.html" class="nl">Gallery</a><a href="catering.html" class="nl">Catering</a><a href="contact.html" class="nl active">Contact</a></nav><div class="nav-right"><a href="tel:7323989022" class="nav-tel"><i class="fas fa-phone-alt"></i> (732) 398-9022</a><a href="menu.html" class="btn-gold">Order Online</a><button class="burger" id="burger"><span></span><span></span><span></span></button></div></div></header>
+<div class="mob-overlay" id="mobOverlay"><div class="mob-panel"><button class="mob-close" id="mobClose">✕</button><a href="index.html" class="mob-nl">Home</a><a href="menu.html" class="mob-nl">Menu</a><a href="reservations.html" class="mob-nl">Reservations</a><a href="gallery.html" class="mob-nl">Gallery</a><a href="catering.html" class="mob-nl">Catering</a><a href="contact.html" class="mob-nl">Contact</a></div></div>
+
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=1920&q=80')"><div class="ph-ov"></div><div class="ph-cnt"><nav class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Contact</span></nav><h1>Get in <em>Touch</em></h1><p>We'd love to hear from you</p></div></section>
+
+<section class="con-sec sec" id="contact">
+  <div class="container">
+    <div class="con-grid">
+      <div class="con-info aos-fade-right">
+        <div class="sec-label">Contact Us</div>
+        <h2 class="sec-title">We're Here to <em>Help</em></h2>
+        <div class="gold-bar"></div>
+        <div class="ci-cards">
+          <div class="ci-card"><div class="ci-ico"><i class="fas fa-map-marker-alt"></i></div><div><h4>Address</h4><p>2215 US Highway 1 South<br>North Brunswick, NJ 08902</p></div></div>
+          <div class="ci-card"><div class="ci-ico"><i class="fas fa-phone-alt"></i></div><div><h4>Phone</h4><a href="tel:7323989022">(732) 398-9022</a></div></div>
+          <div class="ci-card"><div class="ci-ico"><i class="fas fa-envelope"></i></div><div><h4>Email</h4><a href="mailto:gurupalace@hotmail.com">gurupalace@hotmail.com</a></div></div>
+          <div class="ci-card"><div class="ci-ico"><i class="fas fa-clock"></i></div><div><h4>Hours</h4><p>Mon–Thu: 11am–3pm, 5–10pm<br>Fri–Sun: 11am–10pm</p></div></div>
+        </div>
+        <div class="con-soc"><h4>Follow Us</h4><div class="cs-row"><a href="#" class="cs-ic fb"><i class="fab fa-facebook-f"></i></a><a href="#" class="cs-ic ig"><i class="fab fa-instagram"></i></a><a href="#" class="cs-ic yelp"><i class="fab fa-yelp"></i></a><a href="#" class="cs-ic tw"><i class="fab fa-x-twitter"></i></a></div></div>
+      </div>
+      <div class="con-form-wrap aos-fade-left">
+        <form class="gp-form" id="conForm" onsubmit="handleContact(event)">
+          <h3>Send Us a Message</h3>
+          <div class="form-row">
+            <div class="fg"><label>Full Name *</label><input type="text" required placeholder="Your full name"/></div>
+            <div class="fg"><label>Email *</label><input type="email" required placeholder="your@email.com"/></div>
+          </div>
+          <div class="fg"><label>Phone</label><input type="tel" placeholder="(555) 000-0000"/></div>
+          <div class="fg"><label>Subject *</label>
+            <select required>
+              <option value="">Select a topic</option>
+              <option>General Inquiry</option><option>Reservation</option>
+              <option>Catering & Events</option><option>Menu Information</option>
+              <option>Feedback</option><option>Other</option>
+            </select>
+          </div>
+          <div class="fg"><label>Message *</label><textarea required rows="5" placeholder="How can we help you?"></textarea></div>
+          <button type="submit" class="btn-gold btn-full btn-lg"><i class="fas fa-paper-plane"></i> Send Message</button>
+        </form>
+      </div>
+    </div>
+    <div class="full-map aos-fade-up">
+      <iframe src="https://maps.google.com/maps?q=2215+US+Highway+1+South+North+Brunswick+NJ+08902&output=embed" width="100%" height="400" style="border:0;border-radius:20px;" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-sec sec warm-bg" id="faq">
+  <div class="container">
+    <div class="sec-head center aos-fade-up"><div class="sec-label">FAQ</div><h2 class="sec-title">Frequently Asked <em>Questions</em></h2><div class="gold-bar center"></div></div>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<footer class="footer"><div class="foot-main"><div class="container"><div class="foot-grid"><div class="foot-brand"><div class="foot-logo"><div class="logo-ring"><span class="logo-star">✦</span></div><div class="logo-txt"><span class="logo-main">Guru Palace</span><span class="logo-sub">Indian Restaurant</span></div></div><p>Authentic Indian cuisine in North Brunswick, NJ.</p></div><div class="foot-col"><h4>Quick Links</h4><ul><li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li><li><a href="menu.html"><i class="fas fa-chevron-right"></i> Menu</a></li><li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li></ul></div></div></div></div><div class="foot-bot"><div class="container"><div class="fb-inner"><p>© 2025 Guru Palace. All Rights Reserved.</p></div></div></div></footer>
+<button id="btt" class="btt-btn"><i class="fas fa-chevron-up"></i></button>
+<div id="toast" class="toast"></div>
+<script src="js/main.js"></script>
+</body>
+</html>

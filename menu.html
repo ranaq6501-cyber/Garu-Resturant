@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Menu | Guru Palace Indian Restaurant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div id="preloader"><div class="pre-inner"><div class="pre-logo"><svg width="64" height="64" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" stroke="#C9963A" stroke-width="2" fill="none"/><text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" font-family="Playfair Display,serif" font-size="18" font-weight="700" fill="#C9963A">GP</text></svg></div><div class="pre-bar"><div class="pre-fill"></div></div></div></div>
+<header class="navbar" id="navbar">
+  <div class="nav-wrap">
+    <a href="index.html" class="logo"><div class="logo-ring"><span class="logo-star">✦</span></div><div class="logo-txt"><span class="logo-main">Guru Palace</span><span class="logo-sub">Indian Restaurant</span></div></a>
+    <nav class="nav-links" id="navLinks"><a href="index.html" class="nl">Home</a><a href="menu.html" class="nl active">Menu</a><a href="reservations.html" class="nl">Reservations</a><a href="gallery.html" class="nl">Gallery</a><a href="catering.html" class="nl">Catering</a><a href="contact.html" class="nl">Contact</a></nav>
+    <div class="nav-right"><a href="tel:7323989022" class="nav-tel"><i class="fas fa-phone-alt"></i> (732) 398-9022</a><a href="menu.html" class="btn-gold">Order Online</a><button class="burger" id="burger"><span></span><span></span><span></span></button></div>
+  </div>
+</header>
+<div class="mob-overlay" id="mobOverlay"><div class="mob-panel"><button class="mob-close" id="mobClose">✕</button><a href="index.html" class="mob-nl">Home</a><a href="menu.html" class="mob-nl">Menu</a><a href="reservations.html" class="mob-nl">Reservations</a><a href="gallery.html" class="mob-nl">Gallery</a><a href="catering.html" class="mob-nl">Catering</a><a href="contact.html" class="mob-nl">Contact</a></div></div>
+
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=1920&q=80')">
+  <div class="ph-ov"></div>
+  <div class="ph-cnt">
+    <nav class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Menu</span></nav>
+    <h1>Our <em>Menu</em></h1>
+    <p>Authentic Indian flavors crafted with passion & precision</p>
+  </div>
+</section>
+
+<section class="menu-sec sec" id="menu">
+  <div class="container">
+    <div class="menu-ctrl aos-fade-up">
+      <div class="msearch-wrap"><i class="fas fa-search"></i><input type="text" id="menuSearch" placeholder="Search dishes (e.g. Butter Chicken, Naan...)"/></div>
+      <div class="diet-row">
+        <button class="diet-btn active" data-f="all">All</button>
+        <button class="diet-btn" data-f="veg"><i class="fas fa-leaf"></i> Vegetarian</button>
+        <button class="diet-btn" data-f="vegan">🌱 Vegan</button>
+        <button class="diet-btn" data-f="gf">🌾 Gluten-Free</button>
+        <button class="diet-btn" data-f="chef">⭐ Chef's Pick</button>
+      </div>
+    </div>
+    <nav class="cat-nav" id="catNav" data-aos="fade-up">
+      <a href="#sec-appetizers" class="cat-a active">Appetizers</a>
+      <a href="#sec-tandoor" class="cat-a">Tandoor</a>
+      <a href="#sec-curries" class="cat-a">Curries</a>
+      <a href="#sec-vegetarian" class="cat-a">Vegetarian</a>
+      <a href="#sec-chef-specials" class="cat-a">Chef Specials</a>
+      <a href="#sec-biryani" class="cat-a">Biryani</a>
+      <a href="#sec-breads" class="cat-a">Breads</a>
+      <a href="#sec-desserts" class="cat-a">Desserts</a>
+      <a href="#sec-beverages" class="cat-a">Beverages</a>
+    </nav>
+    <div id="menuContent"></div>
+  </div>
+</section>
+
+<section class="order-cta dark-tex sec" style="padding:70px 0">
+  <div class="container center aos-fade-up">
+    <h2 class="sec-title light">Ready to <em>Order?</em></h2>
+    <p class="text-lt">Place your order online, call us, or walk in — we're ready to serve you!</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:28px">
+      <a href="tel:7323989022" class="btn-gold btn-lg"><i class="fas fa-phone"></i> Call to Order</a>
+      <a href="#" class="btn-outline-w btn-lg"><i class="fas fa-mobile-alt"></i> Order via App</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="foot-main"><div class="container"><div class="foot-grid"><div class="foot-brand"><div class="foot-logo"><div class="logo-ring"><span class="logo-star">✦</span></div><div class="logo-txt"><span class="logo-main">Guru Palace</span><span class="logo-sub">Indian Restaurant</span></div></div><p>Authentic Indian cuisine in North Brunswick, NJ.</p><div class="foot-soc"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-yelp"></i></a></div></div><div class="foot-col"><h4>Quick Links</h4><ul><li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li><li><a href="menu.html"><i class="fas fa-chevron-right"></i> Menu</a></li><li><a href="reservations.html"><i class="fas fa-chevron-right"></i> Reservations</a></li><li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li></ul></div><div class="foot-col"><h4>Contact</h4><div class="foot-contact"><p><i class="fas fa-map-marker-alt"></i> 2215 US Hwy 1 South, NJ</p><p><i class="fas fa-phone"></i> <a href="tel:7323989022">(732) 398-9022</a></p></div></div></div></div></div><div class="foot-bot"><div class="container"><div class="fb-inner"><p>© 2025 Guru Palace. All Rights Reserved.</p><div class="pay-ico"><i class="fab fa-cc-visa"></i><i class="fab fa-cc-mastercard"></i><i class="fab fa-cc-amex"></i><i class="fab fa-apple-pay"></i></div></div></div></div></footer>
+
+<!-- CART -->
+<div class="cart-ov" id="cartOv"></div>
+<div class="cart-sidebar" id="cartSide">
+  <div class="cart-hd"><h3><i class="fas fa-shopping-cart"></i> Your Order</h3><button id="cartClose">✕</button></div>
+  <div class="cart-body" id="cartBody"><div class="cart-empty"><i class="fas fa-utensils"></i><p>Your cart is empty</p></div></div>
+  <div class="cart-foot" id="cartFoot" style="display:none"><div class="cart-sub"><span>Subtotal</span><span id="cartTotal">$0.00</span></div><button class="btn-gold btn-full" onclick="showToast('🎉 Checkout coming soon!','success')">Proceed to Checkout</button></div>
+</div>
+<button class="cart-fab" id="cartFab"><i class="fas fa-shopping-cart"></i><span class="cart-cnt" id="cartCnt"></span></button>
+
+<button id="btt" class="btt-btn"><i class="fas fa-chevron-up"></i></button>
+<div id="toast" class="toast"></div>
+<script src="js/main.js"></script>
+</body>
+</html>
